@@ -1,0 +1,11 @@
+services:
+  swift-encryptor:
+    image: anssi/fcsc2025-pwn-swift-encryptor:latest
+    environment:
+      - HOOS_CTF_EMAIL=${HOOS_CTF_EMAIL:-}
+      - HOOS_CTF_USERNAME=${HOOS_CTF_USERNAME:-}
+      - LANGUAGE=${LANGUAGE:-fr}
+    labels:
+      ho.ctf.cyrhades: "challenge"
+    ports:
+      - ${PORT}:4000
